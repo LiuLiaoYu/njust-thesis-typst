@@ -1,0 +1,197 @@
+
+% * 发展历史
+
+@article{WANG2022143,
+  title    = {Progress in Machine Translation},
+  journal  = {Engineering},
+  volume   = {18},
+  pages    = {143-153},
+  year     = {2022},
+  issn     = {2095-8099},
+  doi      = {https://doi.org/10.1016/j.eng.2021.03.023},
+  url      = {https://www.sciencedirect.com/science/article/pii/S2095809921002745},
+  author   = {Haifeng Wang and Hua Wu and Zhongjun He and Liang Huang and Kenneth Ward Church},
+  keywords = {Machine translation, Neural machine translation, Simultaneous translation},
+  abstract = {After more than 70 years of evolution, great achievements have been made in machine translation. Especially in recent years, translation quality has been greatly improved with the emergence of neural machine translation (NMT). In this article, we first review the history of machine translation from rule-based machine translation to example-based machine translation and statistical machine translation. We then introduce NMT in more detail, including the basic framework and the current dominant framework, Transformer, as well as multilingual translation models to deal with the data sparseness problem. In addition, we introduce cutting-edge simultaneous translation methods that achieve a balance between translation quality and latency. We then describe various products and applications of machine translation. At the end of this article, we briefly discuss challenges and future research directions in this field.}
+}
+
+% =======================================================
+% * 评价指标
+
+% - 综述
+@article{math11041006,
+  author         = {Lee, Seungjun and Lee, Jungseob and Moon, Hyeonseok and Park, Chanjun and Seo, Jaehyung and Eo, Sugyeong and Koo, Seonmin and Lim, Heuiseok},
+  title          = {A Survey on Evaluation Metrics for Machine Translation},
+  journal        = {Mathematics},
+  volume         = {11},
+  year           = {2023},
+  number         = {4},
+  article-number = {1006},
+  url            = {https://www.mdpi.com/2227-7390/11/4/1006},
+  issn           = {2227-7390},
+  abstract       = {The success of Transformer architecture has seen increased interest in machine translation (MT). The translation quality of neural network-based MT transcends that of translations derived using statistical methods. This growth in MT research has entailed the development of accurate automatic evaluation metrics that allow us to track the performance of MT. However, automatically evaluating and comparing MT systems is a challenging task. Several studies have shown that traditional metrics (e.g., BLEU, TER) show poor performance in capturing semantic similarity between MT outputs and human reference translations. To date, to improve performance, various evaluation metrics have been proposed using the Transformer architecture. However, a systematic and comprehensive literature review on these metrics is still missing. Therefore, it is necessary to survey the existing automatic evaluation metrics of MT to enable both established and new researchers to quickly understand the trend of MT evaluation over the past few years. In this survey, we present the trend of automatic evaluation metrics. To better understand the developments in the field, we provide the taxonomy of the automatic evaluation metrics. Then, we explain the key contributions and shortcomings of the metrics. In addition, we select the representative metrics from the taxonomy, and conduct experiments to analyze related problems. Finally, we discuss the limitation of the current automatic metric studies through the experimentation and our suggestions for further research to improve the automatic evaluation metrics.},
+  doi            = {10.3390/math11041006}
+}
+
+@inproceedings{marie-etal-2021-scientific,
+  title     = {Scientific Credibility of Machine Translation Research: A Meta-Evaluation of 769 Papers},
+  author    = {Marie, Benjamin  and
+               Fujita, Atsushi  and
+               Rubino, Raphael},
+  editor    = {Zong, Chengqing  and
+               Xia, Fei  and
+               Li, Wenjie  and
+               Navigli, Roberto},
+  booktitle = {Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)},
+  month     = aug,
+  year      = {2021},
+  address   = {Online},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2021.acl-long.566},
+  doi       = {10.18653/v1/2021.acl-long.566},
+  pages     = {7297--7306},
+  abstract  = {This paper presents the first large-scale meta-evaluation of machine translation (MT). We annotated MT evaluations conducted in 769 research papers published from 2010 to 2020. Our study shows that practices for automatic MT evaluation have dramatically changed during the past decade and follow concerning trends. An increasing number of MT evaluations exclusively rely on differences between BLEU scores to draw conclusions, without performing any kind of statistical significance testing nor human evaluation, while at least 108 metrics claiming to be better than BLEU have been proposed. MT evaluations in recent papers tend to copy and compare automatic metric scores from previous work to claim the superiority of a method or an algorithm without confirming neither exactly the same training, validating, and testing data have been used nor the metric scores are comparable. Furthermore, tools for reporting standardized metric scores are still far from being widely adopted by the MT community. After showing how the accumulation of these pitfalls leads to dubious evaluation, we propose a guideline to encourage better automatic MT evaluation along with a simple meta-evaluation scoring method to assess its credibility.}
+}
+
+% - BLEU
+@inproceedings{papineni-etal-2002-bleu,
+  title     = {{B}leu: a Method for Automatic Evaluation of Machine Translation},
+  author    = {Papineni, Kishore  and
+               Roukos, Salim  and
+               Ward, Todd  and
+               Zhu, Wei-Jing},
+  editor    = {Isabelle, Pierre  and
+               Charniak, Eugene  and
+               Lin, Dekang},
+  booktitle = {Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics},
+  month     = jul,
+  year      = {2002},
+  address   = {Philadelphia, Pennsylvania, USA},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P02-1040},
+  doi       = {10.3115/1073083.1073135},
+  pages     = {311--318}
+}
+
+% - ROUGE
+@inproceedings{lin-2004-rouge,
+  title     = {{ROUGE}: A Package for Automatic Evaluation of Summaries},
+  author    = {Lin, Chin-Yew},
+  booktitle = {Text Summarization Branches Out},
+  month     = jul,
+  year      = {2004},
+  address   = {Barcelona, Spain},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/W04-1013},
+  pages     = {74--81}
+}
+
+
+% =======================================================
+% * 统计机器翻译
+
+% - 统计机器翻译综述
+@inproceedings{Hassan2014StatisticalMT,
+  title     = {Statistical Machine Translation},
+  author    = {Hany Hassan and Kareem Darwish},
+  booktitle = {NLP of Semitic Languages},
+  year      = {2014},
+  url       = {https://api.semanticscholar.org/CorpusID:7721910}
+}
+
+% - 统计机器翻译方法综述(不好看懂)
+@article{Brown1993TheMO,
+  title   = {The Mathematics of Statistical Machine Translation: Parameter Estimation},
+  author  = {Peter F. Brown and Stephen Della Pietra and Vincent J. Della Pietra and Robert L. Mercer},
+  journal = {Comput. Linguistics},
+  year    = {1993},
+  volume  = {19},
+  pages   = {263-311},
+  url     = {https://api.semanticscholar.org/CorpusID:13259913}
+}
+
+% =======================================================
+% * 神经机器翻译
+
+
+% - 综述类
+@article{TAN20205,
+  title    = {Neural machine translation: A review of methods, resources, and tools},
+  journal  = {AI Open},
+  volume   = {1},
+  pages    = {5-21},
+  year     = {2020},
+  issn     = {2666-6510},
+  doi      = {https://doi.org/10.1016/j.aiopen.2020.11.001},
+  url      = {https://www.sciencedirect.com/science/article/pii/S2666651020300024},
+  author   = {Zhixing Tan and Shuo Wang and Zonghan Yang and Gang Chen and Xuancheng Huang and Maosong Sun and Yang Liu},
+  keywords = {neural Machine translation, Attention mechanism, Deep learning, Natural language processing},
+  abstract = {Machine translation (MT) is an important sub-field of natural language processing that aims to translate natural languages using computers. In recent years, end-to-end neural machine translation (NMT) has achieved great success and has become the new mainstream method in practical MT systems. In this article, we first provide a broad review of the methods for NMT and focus on methods relating to architectures, decoding, and data augmentation. Then we summarize the resources and tools that are useful for researchers. Finally, we conclude with a discussion of possible future research directions.}
+}
+
+@article{冯洋_2020_神经机器翻译前沿综述,
+  author       = {冯洋 and 邵晨泽},
+  title        = { 神经机器翻译前沿综述 },
+  organization = {中国科学院计算技术研究所 and 中国科学院计算技术研究所},
+  journal      = {中文信息学报},
+  year         = {2020},
+  volume       = {34},
+  number       = {7},
+  pages        = {1-18},
+  month        = {7}
+}
+
+
+@article{章钧津_2024_神经机器翻译综述,
+  author       = {章钧津 and 田永红 and 宋哲煜 and 郝宇峰},
+  title        = { 神经机器翻译综述 },
+  organization = {内蒙古工业大学},
+  journal      = {计算机工程与应用},
+  year         = {2024},
+  volume       = {60},
+  number       = {4},
+  pages        = {57-74},
+  month        = {2}
+}
+
+@article{曹智泉_2024_预训练神经机器翻译研究进展分析,
+  author       = {曹智泉 and 穆永誉 and 肖桐 and 李北 and 张春良 and 朱靖波},
+  title        = { 预训练神经机器翻译研究进展分析 },
+  organization = {东北大学},
+  journal      = {中文信息学报},
+  year         = {2024},
+  volume       = {38},
+  number       = {6},
+  pages        = {1-23},
+  month        = {6}
+}
+
+% - RNN
+% 第一篇
+@inproceedings{Kalchbrenner2013RecurrentCT,
+  title     = {Recurrent Continuous Translation Models},
+  author    = {Nal Kalchbrenner and Phil Blunsom},
+  booktitle = {Conference on Empirical Methods in Natural Language Processing},
+  year      = {2013},
+  url       = {https://api.semanticscholar.org/CorpusID:12639289}
+}
+
+% - 预训练和大语言模型
+@inproceedings{zhu-etal-2023-ji,
+  title     = {机器翻译和大语言模型研究进展(Research Development of Machine translation and Large Language Model)},
+  author    = {Zhu, Wenhao  and
+               Zhou, Hao  and
+               Gao, Changjiang  and
+               Liu, Sizhe  and
+               Huang, Shujian},
+  editor    = {Zhang, Jiajun},
+  booktitle = {Proceedings of the 22nd Chinese National Conference on Computational Linguistics (Volume 2: Frontier Forum)},
+  month     = aug,
+  year      = {2023},
+  address   = {Harbin, China},
+  publisher = {Chinese Information Processing Society of China},
+  url       = {https://aclanthology.org/2023.ccl-2.3},
+  pages     = {30--39},
+  abstract  = {{``}机器翻译旨在通过计算机自动将一种自然语言翻译成另一种自然语言,这个过程对于机器翻译模型的语言理解、语言生成能力有着极高的要求。因此机器翻译一直以来都是一项极具研究价值和研究难度的自然语言处理任务。近期研究表明,大语言模型能够根据人类指令完成包括翻译在内的许多任务,在这一过程中展现出强大的语言理解和生成能力,为自然语言处理范式革新提供了新的可能。为了在大语言模型支持下更好地完成机器翻译任务,研究人员对大语言模型的机器翻译和多语言能力进行了大量的研究和分析。本文从以下三方面介绍相关研究热点和最新进展,包括:大语言模型翻译能力评估、大语言模型翻译能力激发、大语言模型在不同语言上的能力展现。{''}},
+  language  = {Chinese}
+}

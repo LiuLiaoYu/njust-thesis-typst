@@ -1,0 +1,9 @@
+**/*.pdf
+**/*.docx
+word-test
+.vscode
+test.typ
+laboratory
+demo
+scripts
+test

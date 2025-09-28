@@ -1,0 +1,15 @@
+[package]
+name = "njust-thesis-typst"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["LiuLiaoYu"]
+license = "MIT"
+description = "南京理工大学研究生论文模板 | NJUST Thesis Template"
+exclude = ["demo"]
+keywords = ["NJUST", "thesis", "template"]
+categories = ["thesis"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.webp"
